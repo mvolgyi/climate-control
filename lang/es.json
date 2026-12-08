@@ -1,0 +1,35 @@
+{
+  "AVCLIMA": {
+    "Control": "Clima y hora (Clima de Kortos)",
+    "Abrir": "Clima y hora",
+    "Cerrar": "Cerrar",
+    "Intensidad": "Intensidad",
+    "ControlarHora": "Mover la hora (oscuridad y color)",
+    "UsarReloj": "Reloj del mundo",
+    "UsarRelojAyuda": "Que la hora siga al reloj del mundo de PF2e cuando avanza el tiempo",
+    "Quitar": "Quitar",
+    "QuitarAyuda": "Saca el clima del módulo en esta escena y vuelve al de Foundry (la oscuridad queda como está)",
+    "Tipos": {
+      "despejado": "Despejado",
+      "lluvia": "Lluvia",
+      "nieve": "Nieve",
+      "niebla": "Niebla",
+      "hojas": "Hojas"
+    },
+    "Keybindings": { "Menu": "Abrir o cerrar el menú de clima" },
+    "Settings": {
+      "OscuridadMaxima": {
+        "Name": "Oscuridad de la noche",
+        "Hint": "Nivel de oscuridad de la escena a medianoche (1 = oscuridad total). Afecta la visión y las reglas de luz de PF2e."
+      },
+      "Duracion": {
+        "Name": "Duración de las transiciones (ms)",
+        "Hint": "Cuánto tarda en cambiar la luz al mover la hora."
+      },
+      "SeguirReloj": {
+        "Name": "Seguir el reloj del mundo",
+        "Hint": "Cuando avanza el tiempo del mundo (reloj de PF2e o de Foundry), la hora del módulo lo sigue."
+      }
+    }
+  }
+}

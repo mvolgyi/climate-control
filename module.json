@@ -1,0 +1,39 @@
+{
+  "id": "av-clima",
+  "title": "Clima de Kortos",
+  "description": "Menú en anillo para el DM: clima con intensidad graduable (lluvia, nieve, niebla, hojas) y ciclo de día y noche que oscurece y tiñe la escena. Se ve igual en todas las pantallas.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "mvolgyi"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.365"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/av-clima.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/mvolgyi/climate-control",
+  "manifest": "https://github.com/mvolgyi/climate-control/releases/latest/download/module.json",
+  "download": "https://github.com/mvolgyi/climate-control/releases/download/v0.1.0/av-clima.zip",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "bugs": "https://github.com/mvolgyi/climate-control/issues"
+}

@@ -1,0 +1,35 @@
+{
+  "AVCLIMA": {
+    "Control": "Weather and time (Clima de Kortos)",
+    "Abrir": "Weather and time",
+    "Cerrar": "Close",
+    "Intensidad": "Intensity",
+    "ControlarHora": "Move the time of day (darkness and color)",
+    "UsarReloj": "World clock",
+    "UsarRelojAyuda": "Follow the PF2e world clock when time advances",
+    "Quitar": "Clear",
+    "QuitarAyuda": "Remove this module's weather from the scene and return to Foundry's (darkness stays as is)",
+    "Tipos": {
+      "despejado": "Clear",
+      "lluvia": "Rain",
+      "nieve": "Snow",
+      "niebla": "Fog",
+      "hojas": "Leaves"
+    },
+    "Keybindings": { "Menu": "Open or close the weather menu" },
+    "Settings": {
+      "OscuridadMaxima": {
+        "Name": "Night darkness",
+        "Hint": "Scene darkness level at midnight (1 = total darkness). Affects vision and PF2e light rules."
+      },
+      "Duracion": {
+        "Name": "Transition duration (ms)",
+        "Hint": "How long the light takes to change when moving the time."
+      },
+      "SeguirReloj": {
+        "Name": "Follow the world clock",
+        "Hint": "When world time advances (PF2e or Foundry clock), the module's time follows it."
+      }
+    }
+  }
+}

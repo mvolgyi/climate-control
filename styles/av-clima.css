@@ -1,0 +1,144 @@
+/* Clima de Kortos: menú del GM. Todo bajo #av-clima-menu / .av-clima para no pisar otros módulos. */
+
+#av-clima-menu {
+  --av-fondo: rgba(18, 22, 30, 0.82);
+  --av-borde: rgba(255, 255, 255, 0.18);
+  --av-acento: #4fd1c5;
+  --av-texto: #f0f0f0;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  color: var(--av-texto);
+  font-family: var(--font-body, sans-serif);
+  pointer-events: auto;
+  user-select: none;
+}
+
+/* Botón compacto */
+#av-clima-menu .av-clima-boton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 18px;
+  border: 1px solid var(--av-borde);
+  background: var(--av-fondo);
+  color: var(--av-texto);
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+#av-clima-menu .av-clima-boton:hover { border-color: var(--av-acento); }
+#av-clima-menu .av-clima-hora { font-variant-numeric: tabular-nums; }
+#av-clima-menu .av-mini { font-size: 11px; opacity: 0.8; }
+
+/* Anillo */
+#av-clima-menu .av-clima-anillo {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.6));
+}
+#av-clima-menu svg { display: block; overflow: visible; }
+
+#av-clima-menu .av-seg {
+  fill: var(--av-fondo);
+  stroke: var(--av-borde);
+  stroke-width: 1;
+  cursor: pointer;
+  transition: fill 0.15s;
+}
+#av-clima-menu .av-seg:hover { fill: rgba(60, 80, 100, 0.9); }
+#av-clima-menu .av-seg.sel { fill: rgba(79, 209, 197, 0.55); stroke: var(--av-acento); }
+
+#av-clima-menu .av-int-fondo { fill: rgba(0, 0, 0, 0.55); }
+#av-clima-menu .av-int { fill: var(--av-acento); }
+#av-clima-menu .av-int-zona { fill: transparent; cursor: ew-resize; }
+
+#av-clima-menu .av-icono {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  pointer-events: none;
+  text-shadow: 0 1px 2px #000;
+}
+#av-clima-menu .av-icono.sel { color: #fff; }
+
+/* Dial de la hora */
+#av-clima-menu .av-dial-pista { fill: none; stroke: rgba(0, 0, 0, 0.6); stroke-width: 22; }
+#av-clima-menu .av-dial-noche,
+#av-clima-menu .av-dial-dia,
+#av-clima-menu .av-dial-crep { fill: none; stroke-width: 6; stroke-linecap: round; }
+#av-clima-menu .av-dial-noche { stroke: #3b4f8f; }
+#av-clima-menu .av-dial-dia { stroke: #f2c14e; }
+#av-clima-menu .av-dial-crep { stroke: #e07a5f; }
+#av-clima-menu .av-dial-zona { fill: none; stroke: transparent; cursor: grab; pointer-events: stroke; }
+
+#av-clima-menu .av-perilla {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font-size: 15px;
+  cursor: grab;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.35);
+  touch-action: none;
+}
+#av-clima-menu .av-perilla.fa-moon { background: #c9d4ff; color: #1e2a4a; }
+
+#av-clima-menu .av-centro { fill: var(--av-fondo); stroke: var(--av-borde); cursor: pointer; }
+#av-clima-menu .av-centro-texto {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.2;
+}
+#av-clima-menu .av-hora-grande { font-size: 22px; font-variant-numeric: tabular-nums; }
+#av-clima-menu .av-tipo { font-size: 11px; opacity: 0.85; }
+
+#av-clima-menu .sin-hora .av-dial-noche,
+#av-clima-menu .sin-hora .av-dial-dia,
+#av-clima-menu .sin-hora .av-dial-crep,
+#av-clima-menu .sin-hora .av-perilla,
+#av-clima-menu .sin-hora .av-hora-grande { opacity: 0.3; }
+#av-clima-menu .sin-hora .av-perilla,
+#av-clima-menu .sin-hora .av-dial-zona { cursor: default; }
+
+/* Panel de abajo */
+#av-clima-menu .av-clima-panel {
+  margin: 6px auto 0;
+  width: 260px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--av-borde);
+  background: var(--av-fondo);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+#av-clima-menu .av-fila { display: flex; align-items: center; gap: 8px; margin: 0; }
+#av-clima-menu .av-fila input[type=range] { flex: 1; }
+#av-clima-menu .av-fila[data-inactivo] { opacity: 0.45; }
+#av-clima-menu .av-botones button {
+  flex: 1;
+  font-size: 12px;
+  height: 26px;
+  line-height: 24px;
+  padding: 0 6px;
+  white-space: nowrap;
+}
